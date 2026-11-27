@@ -1,0 +1,1 @@
+Fitness is the measured score of the current search leader. The finalist panels use boltzmann scoring. Points show the reported adsorption-energy estimates with one modeled standard error. Shading marks each target window. The table counts structurally valid probes and all attempted placements.
