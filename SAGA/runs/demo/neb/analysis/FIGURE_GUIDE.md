@@ -1,1 +1,0 @@
-Each line starts at the energy of its initial image. For a reaction search, barriers.csv includes every slab and step. Each selected profile is the accepted band with lowest transition-state energy in that group. An empty barrier is unresolved.

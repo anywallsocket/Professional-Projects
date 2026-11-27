@@ -1,9 +1,0 @@
-ase>=3.26,<4
-mace-torch==0.3.15
-numpy>=1.26,<3
-scipy>=1.10
-scikit-learn>=1.4,<2
-matplotlib>=3.8,<4
-pandas>=2,<3
-rich>=13,<15
-mpmath>=1.2
