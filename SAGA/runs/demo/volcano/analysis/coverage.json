@@ -1,0 +1,5 @@
+{
+  "corrected": 1,
+  "skipped": [],
+  "policy": "Only fully corrected rows are solved; no median fill or zero fallback"
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "run_id": "ad69d8b05ea047d6913a4df60afeb00e",
+    "surface_id": "c000022",
+    "temperature": 600.0,
+    "model_sha256": "2ddb079cee0e131eaaf6912ba581b394551ead283e95c99cfe78c605d10b5736",
+    "source_sha256": "d141a2ff5f50cad2338db39899b2fac205594c2b83f48df191b8b8f07ecb810c",
+    "assumptions": "absolute relative-to-clean-slab; gas enthalpy only; Shomate gas entropy in NEB",
+    "settings": {
+      "neb_root": "runs/demo/volcano/records",
+      "model": "/Users/air/.cache/mace/20231210mace128L0_energy_epoch249model",
+      "out": "runs/demo/volcano/vib",
+      "device": "cpu",
+      "precision": "float64",
+      "temperature": 600.0,
+      "surface": null,
+      "n_surfaces": null,
+      "mobile_cut": 0.0,
+      "delta": 0.01,
+      "fmax": 0.1,
+      "gas_fmax": 0.001,
+      "energy_tolerance": 0.02,
+      "frequency_floor": 0.0,
+      "list": false
+    },
+    "gas": {
+      "H2": 0.46650842548417143,
+      "N2": 0.3343258743827413,
+      "NH3": 1.151647310765111
+    },
+    "adsorbate": {
+      "H": 0.16198677743519585,
+      "N": 0.03734428154127564,
+      "N2": -0.14152423404988967,
+      "NH": 0.2535864483824285,
+      "NH2": 0.5557363693590177,
+      "NH3": 0.696097246562158
+    },
+    "transition_state": {
+      "N2_2N": -0.04191868502331772,
+      "N_NH": 0.08618178915839683,
+      "NH_NH2": 0.4037136480612097,
+      "NH2_NH3": 0.6620183633158245
+    }
+  }
+]
