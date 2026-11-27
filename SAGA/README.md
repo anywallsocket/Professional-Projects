@@ -78,23 +78,12 @@ Pass a run directory directly or give `--out DIRECTORY` to choose the analysis d
 
 # References
 
-[1]
+[1] I. Batatia; D. P. Kovács; G. N. C. Simm; C. Ortner; G. Csányi. MACE: Higher order equivariant message passing neural networks for fast and accurate force fields. Advances in Neural Information Processing Systems 35, 11423–11436 (2022).
 
-I. Batatia; D. P. Kovács; G. N. C. Simm; C. Ortner; G. Csányi. MACE: Higher order equivariant message passing neural networks for fast and accurate force fields. Advances in Neural Information Processing Systems 35, 11423–11436 (2022).
+[2] A. H. Larsen; J. J. Mortensen; J. Blomqvist; I. E. Castelli; R. Christensen; M. Dułak; J. Friis; M. N. Groves; B. Hammer; C. Hargus; E. D. Hermes; P. C. Jennings; P. B. Jensen; J. R. Kermode; J. R. Kitchin; E. L. Kolsbjerg; J. Kubal; K. Kaasbjerg; S. Lysgaard; J. B. Maronsson; T. Maxson; T. Olsen; L. Pastewka; A. A. Peterson; C. Rostgaard; J. Schiøtz; O. Schütt; M. Strange; K. S. Thygesen; T. Vegge; L. Vilhelmsen; M. Walter; Z. Zeng; K. W. Jacobsen. The atomic simulation environment—A Python library for working with atoms. Journal of Physics: Condensed Matter 29, 273002 (2017).
 
+[3] G. Henkelman; B. P. Uberuaga; H. Jónsson. A climbing image nudged elastic band method for finding saddle points and minimum energy paths. The Journal of Chemical Physics 113, 9901–9904 (2000).
 
-[2]
+[4] A. H. Motagamwala; J. A. Dumesic. Microkinetic modeling: A tool for rational catalyst design. Chemical Reviews 121, 1049–1076 (2021).
 
- A. H. Larsen; J. J. Mortensen; J. Blomqvist; I. E. Castelli; R. Christensen; M. Dułak; J. Friis; M. N. Groves; B. Hammer; C. Hargus; E. D. Hermes; P. C. Jennings; P. B. Jensen; J. R. Kermode; J. R. Kitchin; E. L. Kolsbjerg; J. Kubal; K. Kaasbjerg; S. Lysgaard; J. B. Maronsson; T. Maxson; T. Olsen; L. Pastewka; A. A. Peterson; C. Rostgaard; J. Schiøtz; O. Schütt; M. Strange; K. S. Thygesen; T. Vegge; L. Vilhelmsen; M. Walter; Z. Zeng; K. W. Jacobsen. The atomic simulation environment—A Python library for working with atoms. Journal of Physics: Condensed Matter 29, 273002 (2017).
-
-[3]
-
-G. Henkelman; B. P. Uberuaga; H. Jónsson. A climbing image nudged elastic band method for finding saddle points and minimum energy paths. The Journal of Chemical Physics 113, 9901–9904 (2000).
-
-[4]
-
-A. H. Motagamwala; J. A. Dumesic. Microkinetic modeling: A tool for rational catalyst design. Chemical Reviews 121, 1049–1076 (2021).
-
-[5]
-
-J. K. Honkala; A. Hellman; I. N. Remediakis; Á. Logadóttir; A. Carlsson; S. Dahl; C. H. Christensen; J. K. Nørskov. Ammonia synthesis from first-principles calculations. Science 307, 555–558 (2005).
+[5] J. K. Honkala; A. Hellman; I. N. Remediakis; Á. Logadóttir; A. Carlsson; S. Dahl; C. H. Christensen; J. K. Nørskov. Ammonia synthesis from first-principles calculations. Science 307, 555–558 (2005).
